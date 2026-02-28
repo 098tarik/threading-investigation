@@ -1,4 +1,4 @@
-# PacketTest — Threading Experiments (CPU vs I/O)
+# Threading Experiments (CPU vs I/O)
 
 Purpose
 -------

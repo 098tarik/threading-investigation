@@ -34,14 +34,14 @@ How to run
 From the repository root run:
 
 ```bash
-python3 PacketTest/compare_threads.py
+python3 threading-investigation/compare_threads.py
 ```
 
 To run individual scripts:
 
 ```bash
-python3 PacketTest/sequential.py
-python3 PacketTest/multithread.py
+python3  threading-investigation/sequential.py
+python3  threading-investigation/multithread.py
 ```
 
 Configuration
